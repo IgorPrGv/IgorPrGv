@@ -1,6 +1,6 @@
 ## Hi there! My name is Igor Pereira. 👋
 
-<p>I'm 22 years old, and I'm a Computer Engineering student at Federal University of Ceará (Universidade Federal do Ceará, UFC). My areas of interest are Software development, Data Science, Embedded systems and Competitive programming. 
+<p>I'm 22 years old, and I'm a Computer Engineering student at Federal University of Ceará (Universidade Federal do Ceará, UFC). My areas of interest are Software development and Data Science. 
 <p>📍 Fortaleza, Ceará, Brazil</p>
 
 ---
